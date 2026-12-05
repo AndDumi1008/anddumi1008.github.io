@@ -144,7 +144,7 @@
   function norm(s) { return s.replace(/\s+/g, ' ').trim().toLowerCase(); }
   function rowTags(row) { return Array.prototype.map.call(row.querySelectorAll('.tags li'), function (li) { return norm(li.textContent); }); }
   function related(tag) {
-    var t = norm(tag), alias = { 'hibernate / jpa': 'hibernate', 'rest / soap': 'rest', 'junit': 'junit', 'node.js': 'node' };
+    var t = norm(tag), alias = { 'hibernate / jpa': 'hibernate', 'spring data jpa / hibernate': 'hibernate', 'rest / soap': 'rest / soap', 'junit 5': 'junit', 'node.js': 'node' };
     var key = alias[t] || t;
     return rows.filter(function (r) { return rowTags(r).some(function (x) { return x === t || x.indexOf(key) === 0; }) || norm(r.textContent).indexOf(t) !== -1; });
   }
