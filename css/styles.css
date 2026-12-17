@@ -223,7 +223,7 @@ h1 {
 .row h3, .row .meta, .row .body { grid-column: 2; min-width: 0; }
 .row h3 { font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.4vw, 26px); letter-spacing: -.02em; }
 .row .meta { color: var(--muted); }
-.row .body { display: grid; gap: 14px; margin-top: 8px; }
+.row .body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 8px; }
 .row .body > p { max-width: 66ch; }
 .bullets { display: grid; gap: 8px; max-width: 70ch; }
 .bullets li { padding-left: 18px; position: relative; }
@@ -236,7 +236,7 @@ h1 {
 }
 .results li { padding: 10px 14px; color: var(--muted); background: var(--surface); min-width: 0; }
 .row:not(.highlight) .results li { background: var(--bg); }
-@media (min-width: 760px) { .results { grid-template-columns: repeat(4, 1fr); } }
+.results { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
 .results b { display: block; font-family: var(--display); font-weight: 900; font-stretch: 112%; font-size: 22px; letter-spacing: -.03em; color: var(--ink); text-transform: none; font-variant-numeric: tabular-nums; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -266,7 +266,7 @@ h1 {
 }
 
 .project.slide {
-  display: grid; grid-template-columns: 1fr; align-content: center;
+  display: grid; grid-template-columns: minmax(0, 1fr); align-content: center;
   row-gap: 18px; padding: 40px var(--gutter);
 }
 .project.slide .num { grid-column: 1; grid-row: auto; font-family: var(--display); font-weight: 900; font-stretch: 112%; font-size: clamp(56px, 9vw, 120px); line-height: .85; letter-spacing: -.04em; text-transform: none; padding: 0; }
@@ -275,7 +275,7 @@ h1 {
 .project.slide .body { grid-column: 1; margin-top: 4px; }
 .project.slide .body > p { font-size: clamp(16px, 1.4vw, 19px); max-width: 60ch; }
 @media (min-width: 900px) {
-  .project.slide { grid-template-columns: 1fr 1.3fr; column-gap: 48px; }
+  .project.slide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); column-gap: 48px; }
   .project.slide .num, .project.slide h3, .project.slide .meta { grid-column: 1; }
   .project.slide .body { grid-column: 2; grid-row: 1 / span 3; align-self: center; margin-top: 0; }
 }

@@ -79,7 +79,7 @@
     knob.style.transform = 'translateX(' + maxX() + 'px)';
     var c = centerOf(fromEl || knob);
     confetti(c.x, c.y, 110);
-    stamp('Nice. Three projects, no fluff.');
+    stamp('Nice. Six projects, no fluff.');
     setTimeout(function () { gate.classList.add('collapsed'); }, 900);
   }
   function maxX() { return track.clientWidth - knob.offsetWidth - 8; }
