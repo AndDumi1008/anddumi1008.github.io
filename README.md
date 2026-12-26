@@ -1,6 +1,6 @@
-# anddumi1008.github.io
+# dasstudio.dev
 
-Personal site of Andrei Dumitrescu, software engineer in Timișoara. Live at <https://anddumi1008.github.io/>.
+Site of das studio, the software studio of Andrei Dumitrescu in Timișoara. Live at <https://dasstudio.dev/>, served by GitHub Pages from this repository; `CNAME` holds the domain.
 
 Plain HTML and CSS, no framework and no build step. GitHub Pages serves the `main` branch as is.
 
@@ -8,7 +8,8 @@ Plain HTML and CSS, no framework and no build step. GitHub Pages serves the `mai
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole site: hero, work, experience, stack, contact |
+| `index.html` | The whole site: intro, services, work, experience, stack, contact |
+| `CNAME` | The custom domain, dasstudio.dev |
 | `css/styles.css` | All styles. Design tokens are at the top of the file |
 | `js/site.js` | Interactions: slide-to-open gate, experience veil, stack tag filter, scroll progress, confetti. Without JS everything is simply visible |
 | `assets/andrei-*.{webp,jpg}` | Profile photo, 480 and 960 px |
